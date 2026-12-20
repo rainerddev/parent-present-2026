@@ -41,6 +41,12 @@ build/Release
 node_modules/
 jspm_packages/
 
+# Python virtual environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/
 
