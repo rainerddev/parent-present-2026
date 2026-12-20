@@ -4,6 +4,7 @@
   "description": "Trip planning for Vienna",
   "scripts": {
     "build": "tsc",
+    "build:site": "node scripts/build_site.mjs",
     "start": "node dist/server.js"
   },
   "type": "commonjs",

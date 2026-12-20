@@ -14,6 +14,15 @@ Compile the TypeScript server:
 node node_modules/typescript/lib/tsc.js
 ```
 
+Build the GitHub Pages artifact:
+
+```sh
+npm run build:site
+```
+
+This creates the ignored `site/` directory containing the frontend, the latest
+event snapshot, all activity data, and slideshow pictures.
+
 Run the local website:
 
 ```sh
@@ -86,6 +95,10 @@ GitHub Pages can host the frontend as static files, but it cannot run the
 Node.js HTTP server. Any Pages deployment must publish the frontend, data, and
 picture assets through a build/deploy workflow. Do not introduce server-side
 runtime assumptions into the browser code.
+
+`.github/workflows/pages.yml` builds and deploys `site/` to GitHub Pages on
+pushes to `main` or through manual workflow dispatch. The repository's Pages
+source must be set to **GitHub Actions** in the repository settings.
 
 ## Conventions
 
