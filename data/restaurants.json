@@ -1,0 +1,102 @@
+[
+  {
+    "nationality": "Japan",
+    "example": "SHIKI Japanese Cuisine (1010)",
+    "particularity": "Konzentriert sich auf saisonale Zutaten, Umami-reiche Brühen, rohe Meeresfrüchte wie Sushi und Sashimi sowie eine präzise Präsentation."
+  },
+  {
+    "nationality": "Italien",
+    "example": "Fabios (1010)",
+    "particularity": "Baut auf hochwertigen regionalen Zutaten, handgemachter Pasta, Olivenöl, gereiftem Käse und schlichten Zubereitungen auf, die den Eigengeschmack in den Vordergrund stellen."
+  },
+  {
+    "nationality": "Thailand",
+    "example": "All Reis Bangkok Street Food (1150)",
+    "particularity": "Bekannt für die Ausgewogenheit von süßen, sauren, salzigen und scharfen Aromen mit Zutaten wie Zitronengras, Galgant, Limette, Fischsauce und Chili."
+  },
+  {
+    "nationality": "Vietnam",
+    "example": "Saigon (1010)",
+    "particularity": "Zeichnet sich durch frische, kräuterbetonte Aromen mit Reisnudeln, knackigem Gemüse, langsam gekochten Brühen und leichten Fischsaucen-Dressings aus."
+  },
+  {
+    "nationality": "Türkei",
+    "example": "Kent (1100 / 1140)",
+    "particularity": "Verbindet anatolische und levantinische Einflüsse mit über Holzkohle gegrilltem Fleisch, üppigen Meze-Variationen, Fladenbrot, Joghurtsaucen und warmen Gewürzen."
+  },
+  {
+    "nationality": "Frankreich",
+    "example": "CHEZ BERNARD Restaurant et Bar (1060)",
+    "particularity": "Betont klassische Kochtechnik, reichhaltige Saucen, Butter, Weinreduktionen, saisonale Produkte und strukturierte Brasserie- oder Fine-Dining-Gänge."
+  },
+  {
+    "nationality": "Spanien",
+    "example": "LOLA (1010)",
+    "particularity": "Setzt auf kleine Gerichte zum Teilen (Tapas), luftgetrocknetes Fleisch, Meeresfrüchte, Olivenöl, Knoblauch, Safran und regionale Weine."
+  },
+  {
+    "nationality": "Griechenland",
+    "example": "Mama Konstantina (1190)",
+    "particularity": "Hebt mediterrane Klassiker wie Olivenöl, Zitrone, Oregano, gegrillte Meeresfrüchte und Fleisch, Feta sowie gemüsebetonte Meze hervor."
+  },
+  {
+    "nationality": "Brasilien",
+    "example": "KIAS Restaurant (1050)",
+    "particularity": "Vereint indigene, afrikanische und portugiesische Wurzeln mit tropischen Zutaten, Zitrusfrüchten, langsam geschmorten Eintöpfen, Wurzelgemüse und gegrilltem Fleisch."
+  },
+  {
+    "nationality": "Korea",
+    "example": "Addiert (Vienna)",
+    "particularity": "Setzt auf fermentierte Pasten wie Gochujang und Doenjang, herzhaft-scharfe Marinaden, Sesamöl, eingelegte Banchan-Beilagen und Reis."
+  },
+  {
+    "nationality": "China",
+    "example": "Red Bowl (1050)",
+    "particularity": "Umfasst vielfältige regionale Traditionen mit Teigtaschen, handgezogenen Nudeln, Wok-Gerichten, Soja- und Essigsaucen sowie Braten."
+  },
+  {
+    "nationality": "Marokko",
+    "example": "Le Petit Maroc (1070)",
+    "particularity": "Kombiniert nordafrikanische Gewürze wie Kreuzkümmel, Safran und Zimt mit langsam geschmorten Tajines, lockerem Couscous, Salzzitronen und Trockenfrüchten."
+  },
+  {
+    "nationality": "Äthiopien",
+    "example": "Café Lalibela (1180)",
+    "particularity": "Im Mittelpunkt stehen kräftig gewürzte Eintöpfe und Linsen, die gemeinsam auf einem schwammigen, fermentierten Teff-Fladenbrot namens Injera serviert und mit der Hand gegessen werden."
+  },
+  {
+    "nationality": "Eritrea",
+    "example": "Red Sea Restaurant (1150)",
+    "particularity": "Teilt ostafrikanische Grundlagen mit Äthiopien und verbindet mit Berbere gewürzte Fleisch- und Gemüseeintöpfe mit Injera und aromatischem Kaffee."
+  },
+  {
+    "nationality": "Libanon",
+    "example": "Al Zaytouna (1010)",
+    "particularity": "Präsentiert frische Kräuter, Tahini, Zitrone, Knoblauch, Granatapfelmelasse, Fladenbrot und bunte Platten mit warmen und kalten Meze neben gegrilltem Fleisch."
+  },
+  {
+    "nationality": "Dominikanische Republik",
+    "example": "Santo – Typisch Dominikanisch (1020)",
+    "particularity": "Verbindet spanische, afrikanische und Taíno-Einflüsse zu herzhaften Gerichten mit Kochbananen, Reis und Bohnen, in Zitrusfrüchten mariniertem Fleisch und Schmorgerichten."
+  },
+  {
+    "nationality": "Nigeria",
+    "example": "Café Precious (WAZOBIA) (1160)",
+    "particularity": "Geprägt von kräftigen Gewürzen, rauchigen Tomaten-Paprika-Basen wie Jollof-Reis, reichhaltigen Nuss- oder Samensuppen, gebratenen Kochbananen und stärkehaltigen Beilagen."
+  },
+  {
+    "nationality": "Indien",
+    "example": "Great Amritsar Indian Restaurant (1030)",
+    "particularity": "Verwendet vielschichtige Gewürzmischungen, Ingwer, Knoblauch, Ghee, Joghurtmarinaden, im Tandoor gebackenes Brot, Linsen und langsam gekochte Currys."
+  },
+  {
+    "nationality": "Indonesien",
+    "example": "Warung Salam Wien (Vienna)",
+    "particularity": "Balanciert süße Sojasauce, Kokosmilch, Garnelenpaste, Erdnüsse und aromatische Gewürzpasten in Reisgerichten, Satay-Spießen und feurigen Sambals aus."
+  },
+  {
+    "nationality": "Peru",
+    "example": "DiningRuhm (Vienna)",
+    "particularity": "Kombiniert einheimische Anden-Zutaten wie Kartoffeln, Mais und Chili mit in Zitrusfrüchten gebeiztem Fisch und starken japanischen (Nikkei-)Einflüssen."
+  }
+]

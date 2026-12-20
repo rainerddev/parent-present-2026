@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Wien 2027</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="background" aria-hidden="true">
+      <div class="background__image background__image--active"></div>
+      <div class="background__image"></div>
+      <div class="background__overlay"></div>
+    </div>
+
+    <main class="page-shell">
+      <section class="content-card" aria-labelledby="page-title">
+        <button class="photo-mode-toggle" type="button" aria-pressed="false">
+          Fotomodus
+        </button>
+
+        <nav class="progress" aria-label="Reisefortschritt">
+          <ol class="progress__list">
+            <li class="progress__step progress__step--active">
+              <button type="button" data-step="1" aria-current="step" aria-label="Start">
+                <span class="progress__stop">1</span>
+              </button>
+            </li>
+            <li class="progress__step">
+              <button type="button" data-step="2" disabled aria-label="Hauptevent">
+                <span class="progress__stop">2</span>
+              </button>
+            </li>
+            <li class="progress__step">
+              <button type="button" data-step="3" disabled aria-label="Extra-Aktivität">
+                <span class="progress__stop">3</span>
+              </button>
+            </li>
+            <li class="progress__step">
+              <button type="button" data-step="4" disabled aria-label="Zusammenfassung">
+                <span class="progress__stop">4</span>
+              </button>
+            </li>
+          </ol>
+        </nav>
+
+        <div class="step-panel step-panel--active" data-panel="1">
+          <p class="eyebrow">Wien Family Trip· 2027</p>
+          <h1 id="page-title">Merry Christmas Mama und Papa</h1>
+          <p class="intro">
+            Ich will euch dieses Jahr wieder einen Trip nach Wien schenken.
+            Zwecks unkreativer Kernidee aber mit schöner Benutzeroberfläche und einem
+            Event eurer Wahl :).
+          </p>
+          <button class="step-action" type="button" data-next-step="2">
+            Planen
+          </button>
+        </div>
+
+        <div class="step-panel" data-panel="2" hidden>
+          <p class="eyebrow">Schritt 2</p>
+          <h2>Hauptevent</h2>
+          <p class="intro">
+            Fangen wir mit einem großen Highlight an: einem Event eurer Wahl.
+            Ich hab mal alles zusammengetragen was 2027 in Wien passiert. Diverse
+            underground events werden natürlich fehlen, aber ihr findet euch sicher was.
+          </p>
+          <div class="event-browser">
+            <div class="event-filters">
+              <label>
+                Kategorie
+                <select id="category-filter">
+                  <option value="">Alle Kategorien</option>
+                </select>
+              </label>
+              <label>
+                Spielstätte
+                <select id="venue-filter">
+                  <option value="">Alle Spielstätten</option>
+                </select>
+              </label>
+            </div>
+            <div class="date-filters">
+              <label>
+                Von
+                <input id="date-from-filter" type="date" min="2027-01-01" max="2027-12-31">
+              </label>
+              <label>
+                Bis
+                <input id="date-to-filter" type="date" min="2027-01-01" max="2027-12-31">
+              </label>
+            </div>
+            <fieldset class="weekday-filters">
+              <legend>Wochentage</legend>
+              <label>
+                <input type="radio" name="weekday-filter" value="" checked>
+                Alle Tage
+              </label>
+              <label>
+                <input type="radio" name="weekday-filter" value="saturday">
+                Nur samstags
+              </label>
+              <label>
+                <input type="radio" name="weekday-filter" value="weekend">
+                Nur am Wochenende
+              </label>
+              <label>
+                <input type="radio" name="weekday-filter" value="friday-sunday">
+                Freitag bis Sonntag
+              </label>
+            </fieldset>
+            <p class="event-count" id="event-count" role="status" aria-live="polite">
+              Veranstaltungen werden geladen …
+            </p>
+            <div class="event-list" id="event-list" role="list" aria-label="Veranstaltungsliste"></div>
+            <article class="event-details" id="event-details" hidden aria-live="polite">
+              <p class="eyebrow">Ausgewählte Veranstaltung</p>
+              <h3 id="event-details-title"></h3>
+              <dl class="event-details__facts">
+                <div>
+                  <dt>Kategorie</dt>
+                  <dd id="event-details-category"></dd>
+                </div>
+                <div>
+                  <dt>Spielstätte</dt>
+                  <dd id="event-details-venue"></dd>
+                </div>
+              </dl>
+              <p id="event-details-description"></p>
+              <div class="event-calendar" aria-label="Terminkalender">
+                <div class="event-calendar__header">
+                  <button class="calendar-nav" type="button" id="event-date-previous" aria-label="Vorheriger Termin">
+                    ←
+                  </button>
+                  <strong id="event-calendar-title"></strong>
+                  <button class="calendar-nav" type="button" id="event-date-next" aria-label="Nächster Termin">
+                    →
+                  </button>
+                </div>
+                <div class="calendar__weekdays" aria-hidden="true">
+                  <span>Mo</span>
+                  <span>Di</span>
+                  <span>Mi</span>
+                  <span>Do</span>
+                  <span>Fr</span>
+                  <span>Sa</span>
+                  <span>So</span>
+                </div>
+                <div class="calendar__grid" id="event-calendar-grid" role="grid"></div>
+                <p class="calendar__selected-date" id="event-calendar-selected-date" aria-live="polite"></p>
+              </div>
+              <a id="event-details-link" href="#" target="_blank" rel="noreferrer">
+                Mehr Informationen
+              </a>
+            </article>
+          </div>
+          <div class="step-actions">
+            <button class="step-action step-action--secondary" type="button" data-previous-step="1">
+              Zurück
+            </button>
+            <button class="step-action" id="main-event-next" type="button" data-next-step="3" disabled>
+              Weiter
+            </button>
+          </div>
+        </div>
+
+        <div class="step-panel" data-panel="3" hidden>
+          <p class="eyebrow">Schritt 3</p>
+          <h2>Extra-Aktivität</h2>
+          <p class="intro">
+            So, jetzt geben wir noch ein paar extras dazu.
+            Ich hab mal ein paar Vorschläge zusammengetragen, aber ihr könnt natürlich
+            auch eigene Ideen einbringen. Ihr könnt gern alles auswählen, was interessant
+            klingt. Ich werd dann, wenn es so weit ist sehen was sich am besten kombinieren lässt.
+          </p>
+          <div class="activity-groups" aria-label="Auswahl zusätzlicher Aktivitäten">
+            <details class="activity-group">
+              <summary>Nationale Küche</summary>
+              <p class="intro">
+                Wien hat viele Restraurants, mit verschiedensten Landesküchen.
+                Bestimmt alles köstlich. Falls was nicht auf der Liste ist, könnt ihr
+                natürlich auch eigene Vorschläge einbringen.
+              </p>
+              <div class="activity-group__content">
+                <div class="activity-list" id="restaurant-list"></div>
+              </div>
+            </details>
+            <details class="activity-group">
+              <summary>Museen</summary>
+              <p class="intro">
+                Ein klassischer Wienbesuch kann natürlich auch ein Museum streifen.
+                Das sollten alle interessanten sein, die es in der Stadt gibt.
+              </p>
+              <div class="activity-group__content">
+                <div class="activity-list" id="museum-list"></div>
+              </div>
+            </details>
+            <details class="activity-group">
+              <summary>Andere Aktivitäten</summary>
+              <p class="intro">
+                Hier noch eine Selektion an Vorschlägen, die nicht in die anderen
+                Kategorien passen.
+              </p>
+              <div class="activity-group__content">
+                <div class="activity-list" id="activity-list"></div>
+              </div>
+            </details>
+          </div>
+          <div class="step-actions">
+            <button class="step-action step-action--secondary" type="button" data-previous-step="2">
+              Zurück
+            </button>
+            <button class="step-action" type="button" data-next-step="4">
+              Weiter
+            </button>
+          </div>
+        </div>
+
+        <div class="step-panel" data-panel="4" hidden>
+          <p class="eyebrow">Schritt 4</p>
+          <h2>Zusammenfassung</h2>
+          <p class="intro">
+            Schaut doch gut aus.
+            Prüft nochmal alles und wenn ihr zufrieden seid, könnt ihr mir mit dem Button unten eure Auswahl schicken.
+          </p>
+          <div class="summary-content" id="summary-content"></div>
+          <button class="step-action" type="button" id="finish-share-button">
+            Abschließen und senden
+          </button>
+          <div class="summary-share" id="summary-share" hidden>
+            <label for="share-message">Nachricht zum Teilen</label>
+            <textarea id="share-message" rows="8" readonly></textarea>
+            <div class="share-actions">
+              <button class="step-action step-action--secondary" type="button" id="copy-share-message">
+                Nachricht kopieren
+              </button>
+              <a class="step-action" id="whatsapp-share" href="#" target="_blank" rel="noreferrer">
+                Mit WhatsApp teilen
+              </a>
+            </div>
+            <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+          </div>
+          <button class="step-action step-action--secondary" type="button" data-previous-step="3">
+            Zurück
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Top Golf",
+        "description": "Outdoor Golf Driving Range mit verschiededen Spielmodi. Auch für Anfänger geeignet. Mit Bar und Restaurant.",
+        "limitations": "Schlechtwetter kann den Spaß einschränken."
+    },
+    {
+        "name": "Escape Room",
+        "description": "Rätselraum, in dem man innerhalb einer bestimmten Zeit aus einem verschlossenen Raum entkommen muss. Viele Angebote verstreut in Wien.",
+        "limitations": "Keine aber wahrscheinlich unlustig bei Hitze"
+    },
+    {
+        "name": "Billard",
+        "description": "Mehrere chillige Bars bieten Billard Tische ohne Reservierung an.",
+        "limitations": "Keine"
+    },
+    {
+        "name": "Stand Up Paddling an der neuen Donau",
+        "description": "Stand Up Paddling ist eine Wassersportart, bei der man auf einem Surfbrett steht und sich mit einem Paddel fortbewegt. Persönliche Erfahrung bestätigt: sehr lustig.",
+        "limitations": "Sommer und gutes Wetter sind Voraussetzung."
+    },
+    {
+        "name": "3D Schwarzlicht Minigolf",
+        "description": "Indoor-Minigolf mit Schwarzlicht, 3D-Effekten und bunten Themenwelten.",
+        "limitations": "Keine"
+    },
+    {
+        "name": "E-Boot fahren auf der Alten Donau",
+        "description": "Gemütlich über die Alte Donau schippern, Musik hören, etwas trinken und zwischendurch ins Wasser springen. Extrem entspannter Nachmittag am Wasser.",
+        "limitations": "Sommer, warmes Wetter und kein starker Wind sind Voraussetzung."
+    }
+]

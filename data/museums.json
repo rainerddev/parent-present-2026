@@ -1,0 +1,442 @@
+[
+  {
+    "name": "Albertina",
+    "description": "Beherbergt eine der weltweit bedeutendsten grafischen Sammlungen sowie die hochkarätige Gemäldesammlung Batliner von Monet bis Picasso.",
+    "District": "1010"
+  },
+  {
+    "name": "Albertina Modern",
+    "description": "Zeigt im Künstlerhaus moderne, postmoderne und zeitgenössische Kunst mit Schwerpunkt auf österreichischen und internationalen Positionen ab 1945.",
+    "District": "1010"
+  },
+  {
+    "name": "Architekturzentrum Wien (Az W)",
+    "description": "Dokumentiert und diskutiert Architektur und Baukultur des 20. und 21. Jahrhunderts im MuseumsQuartier.",
+    "District": "1070"
+  },
+  {
+    "name": "Arnold Schönberg Center",
+    "description": "Widmet sich dem Leben, Werk und musiktheoretischen Nachlass des Komponisten Arnold Schönberg.",
+    "District": "1030"
+  },
+  {
+    "name": "Augarten Porzellanmuseum",
+    "description": "Präsentiert die über 300-jährige Geschichte und Handwerkskunst der Wiener Porzellanmanufaktur Augarten.",
+    "District": "1020"
+  },
+  {
+    "name": "Bank Austria Kunstforum Wien",
+    "description": "Veranstaltet hochkarätige Wechselausstellungen zur klassischen Moderne und Gegenwartskunst auf der Freyung.",
+    "District": "1010"
+  },
+  {
+    "name": "Beethoven Museum",
+    "description": "Beleuchtet im Haus des Heiligenstädter Testaments Leben, Schaffen und Nachwirkung von Ludwig van Beethoven.",
+    "District": "1190"
+  },
+  {
+    "name": "Beethoven Pasqualatihaus",
+    "description": "Zeigt als Gedenkstätte in einer ehemaligen Wohnung des Komponisten Erinnerungsstücke aus seiner Wiener Zeit.",
+    "District": "1010"
+  },
+  {
+    "name": "Belvedere (Oberes & Unteres Belvedere)",
+    "description": "Vereint im barocken Schlossensemble österreichische Kunst vom Mittelalter bis zur Moderne, darunter Gustav Klimts „Der Kuss“.",
+    "District": "1030"
+  },
+  {
+    "name": "Belvedere 21",
+    "description": "Präsentiert in einem Bau der Nachkriegsmoderne zeitgenössische Kunst, Film und Skulptur.",
+    "District": "1030"
+  },
+  {
+    "name": "Bestattungsmuseum am Zentralfriedhof",
+    "description": "Gibt kulturhistorische Einblicke in die Wiener Bestattungskultur, Trauerbräuche und historische Särge.",
+    "District": "1110"
+  },
+  {
+    "name": "Brennpunkt – Museum der Heizkultur Wien",
+    "description": "Zeigt die technische und soziale Entwicklung des Heizens vom historischen Kachelofen bis zur modernen Fernwärme.",
+    "District": "1120"
+  },
+  {
+    "name": "Circus- und Clownmuseum Wien",
+    "description": "Dokumentiert die Geschichte von Zirkus, Varieté, Zauberkunst und Wiener Unterhaltungskultur.",
+    "District": "1020"
+  },
+  {
+    "name": "Das Rote Wien im Waschsalon Karl-Marx-Hof",
+    "description": "Beleuchtet die sozialpolitischen Reformen, den Gemeindebau und die Arbeiterbewegung der Zwischenkriegszeit in Wien.",
+    "District": "1190"
+  },
+  {
+    "name": "Dom Museum Wien",
+    "description": "Vereint mittelalterliche Sakralkunst aus dem Stephansdom mit moderner und zeitgenössischer Kunst.",
+    "District": "1010"
+  },
+  {
+    "name": "Ephesos Museum",
+    "description": "Zeigt in der Neuen Burg antike Skulpturen, Reliefs und archäologische Funde aus der antiken Stadt Ephesos.",
+    "District": "1010"
+  },
+  {
+    "name": "Ernst Fuchs Museum",
+    "description": "Präsentiert in der von Otto Wagner entworfenen Villa die fantastisch-realistischen Werke des Malers Ernst Fuchs.",
+    "District": "1140"
+  },
+  {
+    "name": "Esperantomuseum der Österreichischen Nationalbibliothek",
+    "description": "Widmet sich der Geschichte des Esperanto und anderer Plansprachen sowie dem Verhältnis von Mensch und Sprache.",
+    "District": "1010"
+  },
+  {
+    "name": "Foltermuseum Wien",
+    "description": "Dokumentiert in einem ehemaligen Flakturm die historische Entwicklung von Strafjustiz und Foltermethoden.",
+    "District": "1060"
+  },
+  {
+    "name": "Foto Arsenal Wien",
+    "description": "Dient als Zentrum für zeitgenössische Fotografie und bildbasierte Medien im Wiener Arsenal.",
+    "District": "1030"
+  },
+  {
+    "name": "Geldmuseum der Oesterreichischen Nationalbank",
+    "description": "Erklärt die Geschichte des Geldes, historische Münzen und Banknoten sowie die Grundlagen der Geldpolitik.",
+    "District": "1090"
+  },
+  {
+    "name": "Gemäldegalerie der Akademie der bildenden Künste",
+    "description": "Zeigt alte Meister wie Hieronymus Boschs Weltgerichtstriptychon neben flämischer, niederländischer und italienischer Malerei.",
+    "District": "1010"
+  },
+  {
+    "name": "Geymüllerschlössel (MAK-Expositur)",
+    "description": "Präsentiert in einem Biedermeier-Sommersitz historisches Mobiliar, dekorative Kunst und eine bedeutende Uhrensammlung.",
+    "District": "1180"
+  },
+  {
+    "name": "Globenmuseum der Österreichischen Nationalbibliothek",
+    "description": "Stellt als weltweit einziges öffentliches Globenmuseum historische Erd-, Himmels-, Mond- und Planetengloben aus.",
+    "District": "1010"
+  },
+  {
+    "name": "Haus der Geschichte Österreich (hdgö)",
+    "description": "Behandelt die politische und gesellschaftliche Zeitgeschichte Österreichs von 1918 bis in die Gegenwart.",
+    "District": "1010"
+  },
+  {
+    "name": "Haus der Musik",
+    "description": "Bietet ein interaktives Klangmuseum sowie Räume zu den großen Komponisten der Wiener Klassik.",
+    "District": "1010"
+  },
+  {
+    "name": "Haydnhaus",
+    "description": "Zeigt als Gedenkstätte des Wien Museums das letzte Wohnhaus und Schaffen von Joseph Haydn.",
+    "District": "1060"
+  },
+  {
+    "name": "Heeresgeschichtliches Museum (HGM)",
+    "description": "Dokumentiert im Arsenal die österreichische Militärgeschichte vom 16. Jahrhundert bis 1945.",
+    "District": "1030"
+  },
+  {
+    "name": "Heidi Horten Collection",
+    "description": "Präsentiert in einem umgebauten Palais eine private Sammlung moderner und zeitgenössischer Kunst von Klimt bis Warhol.",
+    "District": "1010"
+  },
+  {
+    "name": "Hermesvilla",
+    "description": "Zeigt im Lainzer Tiergarten das von Kaiser Franz Joseph für Kaiserin Elisabeth erbaute Schlösschen samt Sonderausstellungen.",
+    "District": "1130"
+  },
+  {
+    "name": "Hofburg – Kaiserappartements, Sisi Museum & Silberkammer",
+    "description": "Ermöglicht Einblicke in die historischen Wohnräume der Habsburger, die imperialen Tafelschätze und das Leben von Kaiserin Elisabeth.",
+    "District": "1010"
+  },
+  {
+    "name": "Hofjagd- und Rüstkammer",
+    "description": "Präsentiert eine der weltgrößten Sammlungen an Prunk-, Turnier- und Jagdwaffen sowie Rüstungen des Adels.",
+    "District": "1010"
+  },
+  {
+    "name": "Johann Strauss Museum – New Dimensions",
+    "description": "Erzählt in einer multimedialen Ausstellung das Leben, Werk und die Musik des Walzerkönigs Johann Strauss.",
+    "District": "1010"
+  },
+  {
+    "name": "Johann Strauss Wohnung",
+    "description": "Erinnert in der ehemaligen Wohnung in der Praterstraße an die Entstehung des Donauwalzers.",
+    "District": "1020"
+  },
+  {
+    "name": "Josephinum – Medizinhistorisches Museum Wien",
+    "description": "Verbindet historische Medizingeschichte mit den weltberühmten anatomischen Wachsmodellen des 18. Jahrhunderts.",
+    "District": "1090"
+  },
+  {
+    "name": "Jüdisches Museum Wien (Palais Eskeles)",
+    "description": "Vermittelt die Geschichte, Kultur und Gegenwart des jüdischen Lebens in Wien mit wechselnden Ausstellungen.",
+    "District": "1010"
+  },
+  {
+    "name": "Jüdisches Museum Wien – Museum Judenplatz",
+    "description": "Zeigt die Überreste der mittelalterlichen Synagoge und beleuchtet das jüdische Leben Wiens im Mittelalter.",
+    "District": "1010"
+  },
+  {
+    "name": "Kaiserliche Schatzkammer Wien",
+    "description": "Bewahrt die Kronjuwelen und Herrschaftsinsignien der Habsburger sowie des Heiligen Römischen Reiches auf.",
+    "District": "1010"
+  },
+  {
+    "name": "Kaiserliche Wagenburg Wien",
+    "description": "Präsentiert im Schlossareal Schönbrunn prunkvolle Kutschen, Schlitten und höfische Fahrzeuge der Habsburger.",
+    "District": "1130"
+  },
+  {
+    "name": "Kapuzinergruft",
+    "description": "Dient als prunkvolle historische Grablege der Habsburger-Dynastie mit über 140 Sarkophagen.",
+    "District": "1010"
+  },
+  {
+    "name": "Kindermuseum Schloss Schönbrunn",
+    "description": "Vermittelt Kindern spielerisch den Alltag, die Etikette und die Kleidung am kaiserlichen Hof.",
+    "District": "1130"
+  },
+  {
+    "name": "Klimt Villa",
+    "description": "Zeigt das letzte erhaltene Atelier Gustav Klimts samt rekonstruiertem Empfangszimmer und Garten.",
+    "District": "1130"
+  },
+  {
+    "name": "Kriminalmuseum Wien",
+    "description": "Dokumentiert im historischen Seifensiederhaus die Wiener Kriminal- und Polizeigeschichte vom Mittelalter bis in die Neuzeit.",
+    "District": "1020"
+  },
+  {
+    "name": "Kunsthalle Wien (MuseumsQuartier & Karlsplatz)",
+    "description": "Präsentiert internationale Wechselausstellungen zeitgenössischer Kunst an zwei Standorten.",
+    "District": "1070 / 1040"
+  },
+  {
+    "name": "Kunst Haus Wien – Museum Hundertwasser",
+    "description": "Zeigt im von Friedensreich Hundertwasser gestalteten Haus dessen Werke sowie Sonderausstellungen zu Fotografie und Ökologie.",
+    "District": "1030"
+  },
+  {
+    "name": "Kunsthistorisches Museum (KHM)",
+    "description": "Gehört zu den größten Kunstmuseen der Welt mit weltberühmten Gemälden alter Meister, der Ägyptisch-Orientalischen Sammlung und der Kunstkammer.",
+    "District": "1010"
+  },
+  {
+    "name": "Leopold Museum",
+    "description": "Präsentiert im MuseumsQuartier die weltweit größte Sammlung von Werken Egon Schieles sowie Meisterwerke der Wiener Moderne.",
+    "District": "1070"
+  },
+  {
+    "name": "Liechtenstein – Gartenpalais",
+    "description": "Beheimatet eine der größten privaten Kunstsammlungen der Welt mit Schwerpunkt auf barocker Malerei und Skulptur.",
+    "District": "1090"
+  },
+  {
+    "name": "Liechtenstein – Stadtpalais",
+    "description": "Zeigt im prunkvollen Palais in der Innenstadt Kunstwerke des Biedermeier und Klassizismus aus den fürstlichen Sammlungen.",
+    "District": "1010"
+  },
+  {
+    "name": "Literaturmuseum der Österreichischen Nationalbibliothek",
+    "description": "Zeichnet im ehemaligen Hofkammerarchiv die Geschichte der österreichischen Literatur vom 18. Jahrhundert bis heute nach.",
+    "District": "1010"
+  },
+  {
+    "name": "MAK – Museum für angewandte Kunst",
+    "description": "Verbindet historische Kunstgewerbesammlungen und Werke der Wiener Werkstätte mit modernem Design und Gegenwartskunst.",
+    "District": "1010"
+  },
+  {
+    "name": "Möbelmuseum Wien",
+    "description": "Zeigt eine der weltgrößten Möbelsammlungen vom imperialen Hofmobiliar bis zum Design des 20. Jahrhunderts.",
+    "District": "1070"
+  },
+  {
+    "name": "Mozarthaus Vienna",
+    "description": "Beleuchtet in der einzigen erhaltenen Wiener Wohnung Mozarts dessen Leben, Schaffen und die Entstehung seiner Meisterwerke.",
+    "District": "1010"
+  },
+  {
+    "name": "mumok – Museum moderner Kunst Stiftung Ludwig Wien",
+    "description": "Präsentiert im MuseumsQuartier Pop-Art, Fluxus, Wiener Aktionismus und internationale Kunst des 20. und 21. Jahrhunderts.",
+    "District": "1070"
+  },
+  {
+    "name": "Museum der Mechitharistenkongregation",
+    "description": "Bewahrt eine bedeutende Sammlung armenischer sakraler Kunst, Handschriften und historischer Drucke auf.",
+    "District": "1070"
+  },
+  {
+    "name": "Museum für Verhütung und Schwangerschaftsabbruch",
+    "description": "Dokumentiert als weltweit einzigartiges Spezialmuseum die Kultur- und Medizingeschichte von Verhütung und Abtreibung.",
+    "District": "1150"
+  },
+  {
+    "name": "Museum im Schottenstift",
+    "description": "Zeigt in einem Wiener Kloster sakrale Kunst und historische Tafelbilder, darunter den spätgotischen Schottenmeisteraltar.",
+    "District": "1010"
+  },
+  {
+    "name": "Narrenturm (Pathologisch-anatomische Sammlung)",
+    "description": "Beheimatet im ältesten Rundbau für Geisteskranke Europas eine medizinisch-wissenschaftliche Sammlung des Naturhistorischen Museums.",
+    "District": "1090"
+  },
+  {
+    "name": "Naturhistorisches Museum Wien (NHM)",
+    "description": "Präsentiert umfassende Sammlungen zu Zoologie, Geologie, Mineralogie, Dinosauriern und Archäologie inklusive der Venus von Willendorf.",
+    "District": "1010"
+  },
+  {
+    "name": "Neidhart Festsaal",
+    "description": "Bewahrt die ältesten erhaltenen profanen Wandmalereien Wiens aus dem 14. Jahrhundert als Teil des Wien Museums.",
+    "District": "1010"
+  },
+  {
+    "name": "Österreichisches Filmmuseum",
+    "description": "Kombiniert Archiv, Kinosaal und Ausstellungen zur internationalen Filmgeschichte und -kunst.",
+    "District": "1010"
+  },
+  {
+    "name": "Österreichisches Gesellschafts- und Wirtschaftsmuseum",
+    "description": "Vermittelt wirtschaftliche Zusammenhänge, Handelsgeschichte und die Methode der Bildstatistik.",
+    "District": "1050"
+  },
+  {
+    "name": "Otto Wagner Hofpavillon Hietzing",
+    "description": "Zeigt den von Otto Wagner für den Kaiser erbauten Jugendstil-Wartepavillon der historischen Wiener Stadtbahn.",
+    "District": "1130"
+  },
+  {
+    "name": "Otto Wagner Pavillon Karlsplatz",
+    "description": "Präsentiert in einem ehemaligen Stadtbahn-Aufnahmsgebäude Leben und architektonisches Werk von Otto Wagner.",
+    "District": "1040"
+  },
+  {
+    "name": "Papyrusmuseum der Österreichischen Nationalbibliothek",
+    "description": "Stellt eine der weltgrößten Sammlungen ägyptischer und antiker Papyri aus dem Alltagsleben des Altertums aus.",
+    "District": "1010"
+  },
+  {
+    "name": "Pratermuseum",
+    "description": "Erzählt im neuen Museumsbau im Prater die Geschichte des ältesten Vergnügungsparks der Welt und seiner Attraktionen.",
+    "District": "1020"
+  },
+  {
+    "name": "Prunksaal der Österreichischen Nationalbibliothek",
+    "description": "Gilt als einer der schönsten barocken Bibliothekssäle der Welt mit historischen Globen und über 200.000 Büchern.",
+    "District": "1010"
+  },
+  {
+    "name": "Rauchfangkehrermuseum",
+    "description": "Dokumentiert die jahrhundertealte Handwerks- und Zunftgeschichte der Wiener Rauchfangkehrer.",
+    "District": "1040"
+  },
+  {
+    "name": "Remise – Verkehrsmuseum der Wiener Linien",
+    "description": "Zeigt in einer historischen Straßenbahnhalle die Entwicklung des öffentlichen Nahverkehrs in Wien von der Pferdetramway bis zur U-Bahn.",
+    "District": "1030"
+  },
+  {
+    "name": "Römermuseum (Wien Museum)",
+    "description": "Präsentiert über den Originalresten zweier römischer Offiziershäuser den Alltag im antiken Legionslager Vindobona.",
+    "District": "1010"
+  },
+  {
+    "name": "Sammlung alter Musikinstrumente (KHM)",
+    "description": "Zeigt in der Neuen Burg historische Tasten-, Streich- und Blasinstrumente von der Renaissance bis ins 20. Jahrhundert.",
+    "District": "1010"
+  },
+  {
+    "name": "Schatzkammer des Deutschen Ordens",
+    "description": "Bewahrt kostbare sakrale Kunstwerke, Reliquiare und Zeugnisse aus der Geschichte des Deutschen Ritterordens auf.",
+    "District": "1010"
+  },
+  {
+    "name": "Schloss Schönbrunn",
+    "description": "Führt durch die prunkvollen Prunkräume und Wohnzimmer der ehemaligen Sommerresidenz der Habsburger.",
+    "District": "1130"
+  },
+  {
+    "name": "SchokoMuseum Wien (Heindl)",
+    "description": "Vermittelt Einblicke in die Herkunft des Kakaos, die Geschichte der Schokolade und die Produktion einer Wiener Konfiserie.",
+    "District": "1230"
+  },
+  {
+    "name": "Schubert Geburtshaus",
+    "description": "Beleuchtet als Gedenkstätte des Wien Museums die Kindheit und Jugend des Komponisten Franz Schubert.",
+    "District": "1090"
+  },
+  {
+    "name": "Schubert Sterbewohnung",
+    "description": "Erinnert in der Wohnung seines Bruders an die letzten Lebenswochen des Komponisten Franz Schubert.",
+    "District": "1040"
+  },
+  {
+    "name": "Secession (Wiener Secessionsgebäude)",
+    "description": "Beheimatet neben zeitgenössischen Kunstausstellungen Gustav Klimts berühmten Beethovenfries in einem ikonischen Jugendstilbau.",
+    "District": "1010"
+  },
+  {
+    "name": "Sigmund Freud Museum",
+    "description": "Zeigt in den ehemaligen Wohn- und Ordinationsräumen in der Berggasse Leben, Werk und die Entstehung der Psychoanalyse.",
+    "District": "1090"
+  },
+  {
+    "name": "Technisches Museum Wien",
+    "description": "Bietet interaktive Ausstellungen zu Physik, Schwerindustrie, Energie, Verkehr, Kommunikation und Alltagstechnik.",
+    "District": "1140"
+  },
+  {
+    "name": "Theatermuseum im Palais Lobkowitz",
+    "description": "Dokumentiert die österreichische Theater-, Opern- und Ballettgeschichte im prachtvollen Barockpalais.",
+    "District": "1010"
+  },
+  {
+    "name": "Uhrenmuseum (Wien Museum)",
+    "description": "Stellt in einem Alt-Wiener Palais über drei Stockwerke hinweg historische Uhren und Zeitmesser aus mehreren Jahrhunderten aus.",
+    "District": "1010"
+  },
+  {
+    "name": "Volkskundemuseum Wien",
+    "description": "Erkundet im Gartenpalais Schönborn historische und gegenwärtige europäische Alltagskultur und Volkskunst.",
+    "District": "1080"
+  },
+  {
+    "name": "Weltmuseum Wien",
+    "description": "Zeigt in der Neuen Burg eine große ethnografische Sammlung mit Objekten aus aller Welt, darunter den altmexikanischen Federschmuck.",
+    "District": "1010"
+  },
+  {
+    "name": "WestLicht – Schauplatz für Fotografie",
+    "description": "Präsentiert wechselnde Ausstellungen hochkarätiger Fotografie sowie eine Sammlung historischer Fotoapparate.",
+    "District": "1070"
+  },
+  {
+    "name": "Wien Museum Karlsplatz",
+    "description": "Erzählt als zentrales Stadtmuseum die Geschichte Wiens von der Frühzeit bis in die Gegenwart mit freiem Eintritt in die Dauerausstellung.",
+    "District": "1040"
+  },
+  {
+    "name": "Wien Museum MUSA",
+    "description": "Zeigt als Museum für zeitgenössische Kunst der Stadt Wien wechselnde Ausstellungen aus der eigenen Kunstsammlung.",
+    "District": "1010"
+  },
+  {
+    "name": "Wiener Ziegelmuseum",
+    "description": "Beleuchtet die Geschichte der Ziegelherstellung und deren Bedeutung für die Architektur und Stadtentwicklung Wiens.",
+    "District": "1140"
+  },
+  {
+    "name": "ZOOM Kindermuseum",
+    "description": "Bietet im MuseumsQuartier Mitmach-Ausstellungen, Werkstätten und Trickfilmstudios speziell für Kinder und Jugendliche.",
+    "District": "1070"
+  }
+]
